@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-scripts": "^5.0.0",
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "@supabase/supabase-js": "^2.43.4",
+    "react-router-dom": "^6.23.1"
+  },
+  "main": "/index.js",
+  "devDependencies": {}
+}
